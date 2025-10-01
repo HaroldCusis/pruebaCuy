@@ -1,0 +1,20 @@
+.footer {
+  background: linear-gradient(to right, #f38a00, #6a001f); /* degradado como en la imagen */
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  border-bottom-left-radius: 27%;
+  border-bottom-right-radius: 27%;
+}
+
+.footer-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.footer-texto {
+  font-size: 0.9rem;
+  font-weight: bold;
+}

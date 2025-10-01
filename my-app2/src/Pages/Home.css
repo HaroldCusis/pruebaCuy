@@ -1,0 +1,81 @@
+
+
+/* Fondo general */
+.containerPrimero {
+  background: linear-gradient(to right, #f38a00, #6a001f); /* degradado como en la imagen */
+  padding: 2rem;
+}
+
+/* Contenedor principal */
+.containerSegundo {
+  background: linear-gradient(to right,  #6a001f ,#f38a00); /* degradado como en la imagen */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Imagen */
+.imagenContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.logoCuyNegro {
+  width: 80%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  margin-bottom: 1rem; 
+
+}
+
+/* Texto */
+.textoCuy {
+  flex: 1;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.tituloPrincipal {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #ffe14d;
+}
+
+.subtitulo {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.descripcion {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  background-color: #ff9800;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #e68900;
+}

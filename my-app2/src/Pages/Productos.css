@@ -1,0 +1,90 @@
+.productosContainer {
+  padding: 2rem;
+  background: linear-gradient(to bottom, #fff3e0, #ffe0b2);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.productosTitulo {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #6a001f;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.productosSubtitulo {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.productosGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.productoCard {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  overflow: hidden;
+  max-width: 300px;
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.productoCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.productoCard img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.productoCard h3 {
+  color: #f38a00;
+  margin-bottom: 0.5rem;
+}
+
+.productoCard p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 1rem;
+  text-align: justify;
+  flex-grow: 1;
+}
+
+.precio {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #6a001f;
+  margin-bottom: 1rem;
+}
+
+.ordenarBtn {
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(to right, #6a001f, #f38a00);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.ordenarBtn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #f38a00, #6a001f);
+}
